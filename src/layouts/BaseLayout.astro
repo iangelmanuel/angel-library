@@ -1,17 +1,14 @@
 ---
 import Analytics from "@vercel/analytics/astro"
-
 import BaseHead from "@/components/seo/BaseHead.astro"
 import JsonLd from "@/components/seo/JsonLd.astro"
-
-import {
-  organizationLd,
-  webSiteLd,
-  type JsonLdBlock,
-  type SeoProps
-} from "@/lib/seo"
 import { SITE } from "@/config/site"
-
+import {
+  type JsonLdBlock,
+  type SeoProps,
+  organizationLd,
+  webSiteLd
+} from "@/lib/seo"
 import "@/styles/global.css"
 
 interface Props extends SeoProps {

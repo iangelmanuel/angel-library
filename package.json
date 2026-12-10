@@ -5,7 +5,7 @@
   "private": false,
   "description": "Biblioteca personal y segundo cerebro técnico para aprender, recordar y reutilizar conocimiento sobre desarrollo de software",
   "license": "MIT",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.28.0",
   "homepage": "https://github.com/iangelmanuel/angel-library",
   "keywords": [
     "astro",
@@ -51,15 +51,15 @@
     "prettier:check": "prettier . --check"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "7.3.6",
-    "@astrojs/sitemap": "3.7.4",
-    "@astrojs/starlight": "0.42.10",
-    "@fontsource-variable/jetbrains-mono": "5.3.0",
-    "@fontsource-variable/onest": "5.3.1",
-    "@iconify-json/lucide": "1.2.152",
+    "@astrojs/markdown-remark": "7.3.10",
+    "@astrojs/sitemap": "3.7.7",
+    "@astrojs/starlight": "0.43.2",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@fontsource-variable/onest": "5.3.2",
+    "@iconify-json/lucide": "1.2.165",
     "@tailwindcss/vite": "4.3.5",
     "@vercel/analytics": "2.0.1",
-    "astro": "7.4.7",
+    "astro": "7.4.14",
     "astro-icon": "1.2.0",
     "tailwindcss": "4.3.5",
     "unist-util-visit": "5.2.0"
@@ -67,15 +67,15 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@eslint/js": "10.0.1",
-    "@trivago/prettier-plugin-sort-imports": "6.0.2",
-    "@types/node": "26.6.6",
-    "eslint": "10.14.0",
-    "eslint-plugin-astro": "3.2.1",
-    "prettier": "3.9.10",
+    "@trivago/prettier-plugin-sort-imports": "6.1.0",
+    "@types/node": "26.6.11",
+    "eslint": "10.16.0",
+    "eslint-plugin-astro": "3.2.3",
+    "prettier": "3.10.2",
     "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.1"
+    "typescript-eslint": "8.75.0"
   }
 }
