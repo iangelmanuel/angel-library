@@ -612,6 +612,11 @@ export const CATEGORIES = {
         description:
           "Diagramas en SVG a partir de texto, ligera alternativa a Mermaid."
       },
+      "javascript-img-auto-parallax": {
+        label: "JavaScript - img-auto-parallax",
+        description:
+          "Web Component que añade profundidad con parallax a cualquier imagen."
+      },
       "css-pico-css": {
         label: "CSS - Pico CSS",
         description:

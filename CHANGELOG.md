@@ -6,7 +6,29 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 
 ## [Unreleased]
 
-- Nuevas notas, snippets y mejoras de contenido que todavía no formen parte de una versión publicada.
+18 entradas nuevas y una subcategoría nueva en Paquetes.
+
+### Añadido
+
+- **18 entradas nuevas**.
+  - **Recursos**: Algo Lab (Aprendizaje), Jellykit (Herramientas de
+    desarrollo), Button Sounds (Animaciones), AWS Amplify (Servicios con
+    capa gratuita) y Stitch Loop (IA).
+  - **Cursos → Plataformas educativas**: 10 cursos gratis de IA y Oracle
+    Agentic AI Foundations Associate.
+  - **Agentes → Claude Code**: guía de Anthropic para entregar código con
+    Claude Code (`/code-review`, `/ship`, `/steward`).
+  - **Aplicaciones**: Ladybird (Navegadores) y midulive (Video y grabación).
+  - **IA Tools → Skills**: migrate-to-rust y App Store Compliance.
+  - **Hallazgos → Código y desarrollo**: rust-anything, Firecrawl y WSM.
+  - **Hallazgos → IA y agentes**: FreeHand.
+  - **Hallazgos → Web y producto**: Unkernel.
+  - **Paquetes → JavaScript - img-auto-parallax** (subcategoría nueva).
+
+### Cambiado
+
+- Cifras del README, `docs/ARCHITECTURE.md` y `PRODUCT.md`: 845 entradas,
+  24 categorías y 187 subcategorías.
 
 ## [0.45.0] — 2026-11-17
 

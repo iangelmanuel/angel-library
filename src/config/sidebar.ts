@@ -173,6 +173,17 @@ export const SIDEBAR = [
             items: [{ autogenerate: { directory: "packages/javascript-pele" } }]
           },
           {
+            label: "JavaScript - img-auto-parallax",
+            collapsed: true,
+            items: [
+              {
+                autogenerate: {
+                  directory: "packages/javascript-img-auto-parallax"
+                }
+              }
+            ]
+          },
+          {
             label: "CSS - Pico CSS",
             collapsed: true,
             items: [{ autogenerate: { directory: "packages/css-pico-css" } }]
